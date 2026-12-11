@@ -1,0 +1,60 @@
+Ma structure est comme ça:
+
+...
+/app
+    /(auth)
+        _layout.tsx
+        login.tsx
+    /(tabs)
+        /patrouille
+            _layout.tsx
+            index.tsx
+            ...
+        /reboisement
+            _layout.tsx
+            index.tsx
+            ...
+        /suivi-pepiniere
+            _layout.tsx
+            index.tsx
+            ...
+        _layout.tsx
+        index.tsx
+    /components
+        custom_picker.tsx
+        CustomDrawerContent.tsx
+        Header.tsx
+        MonitoringHeader.tsx
+    _layout.tsx
+    index.tsx
+/assets
+/node_modules
+/src
+    /config
+        api.ts
+    /context
+        AuthContext.tsx
+    /db
+        /repositories
+        index.ts
+    /hooks
+        ...
+    /services
+        ...
+    /types
+        /dto
+        /entites
+        /mappers
+        netinfo.d.ts
+    /utils
+        ...
+.gitattributes
+.gitignore
+app.json
+...
+
+Et voilà le fonctionnement des rôles:
+- Admin: va dans index qui peut accéder à tout ces pages
+- Pépinieriste: a seulement accès à /suivi-pepiniere
+- Reboiseur: a seulement accès à /reboisement
+- Patrouilleur: a seulement accès à /patrouille
